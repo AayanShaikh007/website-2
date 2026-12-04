@@ -1,6 +1,64 @@
 // Project descriptions: old portfolio, Devpost, and linked repositories.
 export const projects = [
   {
+    "slug": "parallax",
+    "title": "Parallax",
+    "category": "AI · JavaScript",
+    "image": "/images/projects/parallax/workspace-preview.webp",
+    "alt": "Parallax workspace with a shared game frame, voice controls and sample conversation",
+    "summary": "A visual and voice copilot for games, code editors, and Windows apps, using the window you choose to share.",
+    "paragraphs": [
+      "A visual and voice copilot for games, code editors, and Windows apps, using the window you choose to share.",
+      "Parallax pairs a shared-window preview with a conversation panel. Typed questions, push-to-talk, a wake word, and call mode provide different ways to ask for help. Each submitted visual question sends one captured JPEG to an Azure OpenAI vision deployment through a local Node.js server.",
+      "The interface includes spoiler controls, optional Brave web research with numbered sources, and a pointing mode that marks an estimated control location inside the captured frame. Voice uses supported local speech recognition or optional Azure transcription, with replies spoken by an installed local voice.",
+      "Credentials stay on the server. Window sharing and voice activity have explicit stop controls, and Windows settings tools require approval before opening. Parallax provides guidance; it does not move the mouse or automatically change system settings.",
+      "The screenshots show a captured War Thunder frame and sample replies, plus the first-run tour. Offline regression tests use mocked services. Live Windows smoke testing is still pending; global shortcuts, an always-on-top game overlay, and proactive coaching remain prototype work."
+    ],
+    "repo": "https://github.com/AayanShaikh007/parallax",
+    "profileOnly": false,
+    "gallery": [
+      {
+        "src": "/images/projects/parallax/workspace-preview.webp",
+        "alt": "Parallax workspace with session controls and a sample game conversation",
+        "caption": "Workspace preview · captured game frame and sample replies"
+      },
+      {
+        "src": "/images/projects/parallax/onboarding-preview.webp",
+        "alt": "Parallax first-run tour introducing shared-window assistance",
+        "caption": "First-run tour · example conversation"
+      }
+    ]
+  },
+  {
+    "slug": "ieee-ai-project-assistant",
+    "title": "IEEE AI Project Assistant",
+    "category": "AI · Python · MCP",
+    "image": "/images/projects/ieee-ai-project-assistant/overview.webp",
+    "alt": "IEEE AI Project Assistant overview with Jira status evidence and source-linked report",
+    "summary": "A Jira coordination tool for IEEE Guelph, combining project status reports with an AI agent that investigates questions using read-only tools.",
+    "paragraphs": [
+      "A Jira coordination tool for IEEE Guelph, combining project status reports with an AI agent that investigates questions using read-only tools.",
+      "Select a workshop and reporting period to review status changes, overdue work, recorded blocker signals, and ownership gaps. Python calculates the dates and metrics before Azure OpenAI drafts a summary with links to Jira evidence. Reports can be downloaded for review.",
+      "The Ask Agent page uses MCP tools to search issues, inspect comments and history, and follow dependencies. An allowlist restricts the investigation to read-only actions, with a budget of eight tool calls and a 180-second limit. Source-reference checks reject answers that cite evidence the agent did not retrieve.",
+      "Built with Python, Starlette, MCP, the Jira REST API, Azure OpenAI, and a JavaScript interface. Credentials remain server-side, with optional password protection and signed sessions for team access.",
+      "This is a working prototype reported as tested against the club’s Jira project. Automated tests use mocked HTTP and synthetic data. Citation checks validate source references, not every conclusion, so AI reports still need human review. Jira edits, message delivery, reusable Agent Skills, and completed n8n automation remain future work. The source repository is private."
+    ],
+    "repo": "https://github.com/AayanShaikh007",
+    "profileOnly": true,
+    "gallery": [
+      {
+        "src": "/images/projects/ieee-ai-project-assistant/overview.webp",
+        "alt": "IEEE project overview showing report filters, status counts and evidence",
+        "caption": "Project overview · source-linked Jira status report"
+      },
+      {
+        "src": "/images/projects/ieee-ai-project-assistant/agent.webp",
+        "alt": "IEEE assistant investigating FPGA task ownership with cited Jira evidence",
+        "caption": "Ask Agent · read-only investigation and expandable sources"
+      }
+    ]
+  },
+  {
     "slug": "gryphplan",
     "title": "GryphPlan",
     "category": "Full-stack · TypeScript",
